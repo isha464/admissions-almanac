@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Review moderation · B-School Admissions Guide</title>
+<style>
+:root{--bg:#1b0a13;--card:#2a111f;--card2:#341828;--tx:#f8eef3;--mu:#e3cfd9;--gold:#e2bd62;--pink:#f38bb3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 60px}h1{font:700 28px/1.2 Georgia,serif;margin:0 0 4px}
+.note{color:var(--mu);font-size:14px}.card{background:var(--card);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;margin:12px 0}
+input,select,textarea,button{font:inherit}.in{min-height:44px;width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:#1f0c17;color:#fff;padding:8px 12px}
+.btn{min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-weight:600}
+.btn.pri{background:#f8e4ee;color:#2a111f;border-color:#f8e4ee}.btn.bad{border-color:#ff9db8;color:#ffd3e4}
+.btn:focus-visible,.in:focus-visible,[role=tab]:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}[role=tab]{min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
+[role=tab][aria-selected=true]{background:var(--gold);color:#2a111f;border-color:var(--gold)}
+.meta{color:var(--mu);font-size:14px}.body{white-space:pre-wrap;margin:8px 0}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:600}.ok{color:#bff0cf}.err{color:#ffb3c8}.rep{background:var(--card2);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;background:#4a3340}
+</style>
+</head>
+<body>
+<main>
+<h1>Review moderation</h1>
+<p class="note">For moderators only. The key is checked on the server and kept only in this browser tab; it is never stored in the site's code.</p>
+<form class="card" id="login" autocomplete="off">
+<label for="key"><b>Moderation key</b></label>
+<div class="row"><input class="in" id="key" type="password" style="flex:1 1 260px" required><button class="btn pri" type="submit">Open queue</button></div>
+<p class="msg err" id="lerr" role="alert"></p>
+</form>
+<section id="queue" hidden>
+<div class="row" style="justify-content:space-between"><div class="tabs" role="tablist" aria-label="Review status"></div><button class="btn" id="out" type="button">Sign out</button></div>
+<p class="msg" id="qmsg" role="status" aria-live="polite"></p>
+<div id="items"></div>
+</section>
+</main>
+<script>
+(function () {
+var API = '/api/admin/reviews', key = sessionStorage.getItem('rvKey') || '', status = 'pending';
+var $ = function (s) { return document.querySelector(s); };
+var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+var call = function (method, qs, body) {
+  return fetch(API + (qs || ''), { method: method, headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
+    .then(function (r) { return r.json().then(function (b) { return { s: r.status, b: b }; }, function () { return { s: r.status, b: {} }; }); }, function () { return { s: 0, b: { message: 'The server could not be reached.' } }; });
+};
+var tabs = [['pending', 'Pending'], ['approved', 'Published'], ['hidden', 'Hidden by reports'], ['rejected', 'Rejected']];
+var drawTabs = function (tally) {
+  $('.tabs').innerHTML = tabs.map(function (t) { return '<button role="tab" type="button" data-s="' + t[0] + '" aria-selected="' + (t[0] === status) + '">' + t[1] + ' (' + ((tally && tally[t[0]]) || 0) + ')</button>'; }).join('');
+};
+var load = function () {
+  $('#qmsg').textContent = 'Loading…';
+  call('GET', '?status=' + status).then(function (r) {
+    if (r.s === 401 || r.s === 503) { sessionStorage.removeItem('rvKey'); key = ''; $('#queue').hidden = true; $('#login').hidden = false; $('#lerr').textContent = r.b.message || 'Not authorised.'; return; }
+    if (r.s !== 200) { $('#qmsg').textContent = r.b.message || 'Could not load the queue.'; return; }
+    $('#login').hidden = true; $('#queue').hidden = false; drawTabs(r.b.tally);
+    $('#qmsg').textContent = r.b.reviews.length ? r.b.reviews.length + ' review(s).' : 'Nothing here.';
+    $('#items').innerHTML = r.b.reviews.map(function (v) {
+      var reps = (v.reports || []).map(function (p) { return '<div>' + esc(p.reason) + (p.note ? ': ' + esc(p.note) : '') + ' <span class="meta">' + esc(p.at.slice(0, 10)) + '</span></div>'; }).join('');
+      return '<article class="card" data-id="' + esc(v.id) + '"><div class="row"><span class="tag">' + esc(v.status) + '</span>' + (v.verified ? '<span class="tag">verified: ' + esc(v.verifyNote) + '</span>' : '<span class="tag">unverified</span>') + '</div>' +
+        '<h2 style="margin:8px 0 2px;font-size:19px">' + esc(v.headline || '(no headline)') + ' · ' + v.overall + '/5</h2>' +
+        '<p class="meta">' + esc(v.collegeName) + ' · ' + esc(v.programmeName) + ' · Class of ' + esc(v.batch) + ' · ' + esc(v.relationName) + ' · sent ' + esc(v.createdAt.slice(0, 16).replace('T', ' ')) + ' UTC</p>' +
+        '<div class="body">' + esc(v.body) + '</div>' + (reps ? '<div class="rep"><b>Reports</b>' + reps + '</div>' : '') + (v.rejectReason ? '<p class="meta">Rejected: ' + esc(v.rejectReason) + '</p>' : '') +
+        '<label class="meta">Note (required to reject or to mark verified)<input class="in note" maxlength="300"></label>' +
+        '<div class="row" style="margin-top:8px">' +
+        (v.status !== 'approved' ? '<button class="btn pri" data-a="approve" type="button">Approve and publish</button>' : '') +
+        (v.status !== 'rejected' ? '<button class="btn bad" data-a="reject" type="button">Reject</button>' : '') +
+        (v.status === 'approved' && !v.verified ? '<button class="btn" data-a="verify" type="button">Mark verified</button>' : '') +
+        (v.verified ? '<button class="btn" data-a="unverify" type="button">Remove verified</button>' : '') +
+        (v.status === 'approved' ? '<button class="btn" data-a="hide" type="button">Hide</button>' : '') +
+        ((v.reports || []).length ? '<button class="btn" data-a="clear_reports" type="button">Clear reports</button>' : '') +
+        '</div><p class="msg" role="status"></p></article>';
+    }).join('');
+  });
+};
+$('#login').addEventListener('submit', function (e) { e.preventDefault(); key = $('#key').value.trim(); sessionStorage.setItem('rvKey', key); $('#lerr').textContent = ''; load(); });
+$('#out').addEventListener('click', function () { sessionStorage.removeItem('rvKey'); key = ''; location.reload(); });
+document.addEventListener('click', function (e) {
+  var t = e.target.closest('[role=tab]'); if (t) { status = t.getAttribute('data-s'); load(); return; }
+  var b = e.target.closest('button[data-a]'); if (!b) return;
+  var art = b.closest('article'), msg = art.querySelector('.msg'), note = art.querySelector('.note').value;
+  b.disabled = true; msg.className = 'msg'; msg.textContent = 'Saving…';
+  call('POST', '', { id: art.getAttribute('data-id'), action: b.getAttribute('data-a'), note: note }).then(function (r) {
+    b.disabled = false;
+    if (r.s === 200) { msg.className = 'msg ok'; msg.textContent = 'Done.'; setTimeout(load, 500); }
+    else { msg.className = 'msg err'; msg.textContent = (r.b.errors && (r.b.errors.note || r.b.errors.action)) || r.b.message || 'That did not work.'; }
+  });
+});
+if (key) load();
+})();
+</script>
+</body>
+</html>
