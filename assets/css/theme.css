@@ -877,3 +877,18 @@ body main .aa-pf .sec,body main .aa-pf .sec+.sec{margin-top:0!important}
   .aa-pf .qf .road li{padding:8px 0!important;width:100%}
   .aa-pf .qf .road li+li{border-top:1px solid var(--hair)}
 }
+
+/* Head to head picker: one layout for the names, "versus" and the swap button, so none of them overlap */
+.h2pick .h2p-row>.h2swap{grid-column:2;grid-row:1;justify-self:center;align-self:end;width:48px;min-height:44px;margin-bottom:6px}
+.h2pick .h2p-row::after{align-self:start;justify-self:center;padding:0;line-height:1.2}
+@media (max-width:640px){
+  .h2pick .h2p-row{grid-template-columns:minmax(0,1fr) 48px!important;grid-template-areas:none!important;gap:6px 14px!important}
+  .h2pick .h2p-row::after{content:none}
+  .h2pick .h2p-row>label.h2p-l:first-of-type{grid-area:1/1/2/2}
+  .h2pick .h2p-row>label.h2p-l:last-of-type{grid-area:2/1/3/2}
+  .h2pick .h2p-row>button.h2swap{grid-area:1/2/3/3;align-self:center;height:48px;min-height:48px;margin:0}
+  .h2swap>span{display:block;transform:rotate(90deg)}
+  .h2pick .h2p-l select.in{font-size:clamp(17px,5.2vw,26px)!important;min-height:52px}
+}
+@media (min-width:641px) and (max-width:1100px){.h2pick .h2p-l select.in{font-size:clamp(23px,3.1vw,34px)!important}}
+@media (min-width:641px) and (max-width:767px){.h2pick .h2p-row{gap:24px 18px!important}}
