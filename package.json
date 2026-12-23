@@ -1,0 +1,6 @@
+{
+  "name": "bschool-admissions-guide",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" }
+}
