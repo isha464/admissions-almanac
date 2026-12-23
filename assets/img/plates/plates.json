@@ -1,0 +1,456 @@
+{
+ "hero-hall-king": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmXwTaeg, exported from design DAHdmeoPZhM, 2720x1530",
+  "crops": {
+   "wide": {
+    "files": [
+     {
+      "file": "hero-hall-king-wide-960.webp",
+      "w": 960,
+      "h": 540,
+      "bytes": 28840
+     },
+     {
+      "file": "hero-hall-king-wide-1440.webp",
+      "w": 1440,
+      "h": 810,
+      "bytes": 50942
+     },
+     {
+      "file": "hero-hall-king-wide-1920.webp",
+      "w": 1920,
+      "h": 1080,
+      "bytes": 73590
+     },
+     {
+      "file": "hero-hall-king-wide-2720.webp",
+      "w": 2720,
+      "h": 1530,
+      "bytes": 111644
+     }
+    ],
+    "ratio": 0.5625,
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQAAj0ZV8W0orcoUQGgAA/v5KO59+YTPPM8s6GDlOTkV5RDuTsieWSFESLwRrluGR3rCFrtVG223vYq1nGXNvUYn6iO2evrG8I6VxssvP18kowAA="
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "hero-hall-king-portrait-480.webp",
+      "w": 480,
+      "h": 600,
+      "bytes": 21892
+     },
+     {
+      "file": "hero-hall-king-portrait-720.webp",
+      "w": 720,
+      "h": 900,
+      "bytes": 37592
+     },
+     {
+      "file": "hero-hall-king-portrait-1080.webp",
+      "w": 1080,
+      "h": 1350,
+      "bytes": 60524
+     }
+    ],
+    "ratio": 1.25,
+    "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoYAB4APu1orVCppaQiqAqpMB2JQBerBpUthNRhn3WaFhwMU4/84rnxRT6AAP75EPf5jnAcT9UDq/LZQWr6vWTRGZOleu/X/ZcMeWu+eNr6npRnhSk0KyUlrz3talES+mr1vDe26YB9Xt61flM34VZSrumv5zBUYMlsFdta08d+VGnXBv07Wu40Mm9kPvqSjCwc6YgMVcVfjxVMbrHBEMogAAA="
+   }
+  }
+ },
+ "opener-institution": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmWac18o, exported from design DAHdmXgW5SE, 2720x1360",
+  "crops": {
+   "wide": {
+    "files": [
+     {
+      "file": "opener-institution-wide-960.webp",
+      "w": 960,
+      "h": 480,
+      "bytes": 30250
+     },
+     {
+      "file": "opener-institution-wide-1440.webp",
+      "w": 1440,
+      "h": 720,
+      "bytes": 52030
+     },
+     {
+      "file": "opener-institution-wide-1920.webp",
+      "w": 1920,
+      "h": 960,
+      "bytes": 73314
+     },
+     {
+      "file": "opener-institution-wide-2720.webp",
+      "w": 2720,
+      "h": 1360,
+      "bytes": 110280
+     }
+    ],
+    "ratio": 0.5,
+    "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JQBOgDSvmZabGK6saXXqwAAD+/kmaGBYi9aGU3u7Col6ABjwRyBVdj7upH6Egi2OV8ntGJmIeIb3ODHwXYOyCcbHdoEKrYdW8ZpAoAAA="
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "opener-institution-portrait-480.webp",
+      "w": 480,
+      "h": 480,
+      "bytes": 20732
+     },
+     {
+      "file": "opener-institution-portrait-720.webp",
+      "w": 720,
+      "h": 720,
+      "bytes": 35120
+     },
+     {
+      "file": "opener-institution-portrait-960.webp",
+      "w": 960,
+      "h": 960,
+      "bytes": 49512
+     }
+    ],
+    "ratio": 1.0,
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADwBACdASoYABgAPu1mq08ppaOiKA1RMB2JQBfPUAGBvxTefGEYjIzzr6llGCSN01gA/v2buqUl1JBh83/55aOurlrgKApOyI8uCk7yZUeZ9DGONzLho7Fjbev5XUvz7twohYDZ1EVI5RFBE6VuRVy3Nsdu3/1N8iXLc17h5Du0esLHfjRFei53XX10F4HFoGNvpP8xC109XbeIE8BVZI3p4DSbiAAA"
+   }
+  }
+ },
+ "opener-field": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmvG2RrM, exported from design DAHdmu3Bf7o, 2720x1360",
+  "crops": {
+   "wide": {
+    "files": [
+     {
+      "file": "opener-field-wide-960.webp",
+      "w": 960,
+      "h": 480,
+      "bytes": 36150
+     },
+     {
+      "file": "opener-field-wide-1440.webp",
+      "w": 1440,
+      "h": 720,
+      "bytes": 64044
+     },
+     {
+      "file": "opener-field-wide-1920.webp",
+      "w": 1920,
+      "h": 960,
+      "bytes": 91522
+     },
+     {
+      "file": "opener-field-wide-2720.webp",
+      "w": 2720,
+      "h": 1360,
+      "bytes": 140880
+     }
+    ],
+    "ratio": 0.5,
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAAwAPu1mqk2ppaQiMAgBMB2JZwAD4/IFMTLnCF3rGjM/AAAA/vQlLl22TZn3FwcPwHpHuWjCuC8S/D+QxyqkIhOzBZgfJcEF2v2d/owhSZvtbbpsV07KhAA="
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "opener-field-portrait-480.webp",
+      "w": 480,
+      "h": 480,
+      "bytes": 29482
+     },
+     {
+      "file": "opener-field-portrait-720.webp",
+      "w": 720,
+      "h": 720,
+      "bytes": 51388
+     },
+     {
+      "file": "opener-field-portrait-960.webp",
+      "w": 960,
+      "h": 960,
+      "bytes": 73390
+     }
+    ],
+    "ratio": 1.0,
+    "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACQBQCdASoYABgAPu1ur1IppiQiqAgBMB2JZwAOifvDmcz5OE1ime7wL3kbFs9AcMPpAJGIAAD+72hvJ+SGhGuHEAoD5QZ4BwHodcGD/tohohne3g8bWJ+RmDyV5I2zIlCJfxKpR0sz4hS8ouoZAfvjdcc5j+1buwHLxAKC5trs18HACM/vUAo9KOBGv5lx21n8HAN49VMGPZfOkbxwdRAj2yQIJi5t7IuwoAAA"
+   }
+  }
+ },
+ "opener-compare": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmgwqopU, exported from design DAHdmspILpI; that export page added a headline and gold stripes that were not asked for, so the website uses a cleaned derivative (derived/opener-compare_clean.png: corner stripe inpainted, left half faded to black)",
+  "crops": {
+   "wide": {
+    "files": [
+     {
+      "file": "opener-compare-wide-960.webp",
+      "w": 960,
+      "h": 480,
+      "bytes": 15200
+     },
+     {
+      "file": "opener-compare-wide-1440.webp",
+      "w": 1440,
+      "h": 720,
+      "bytes": 25670
+     },
+     {
+      "file": "opener-compare-wide-1920.webp",
+      "w": 1920,
+      "h": 960,
+      "bytes": 35930
+     },
+     {
+      "file": "opener-compare-wide-2720.webp",
+      "w": 2720,
+      "h": 1360,
+      "bytes": 54662
+     }
+    ],
+    "ratio": 0.5,
+    "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABQAgCdASoYAAwAA4BaJZQBTAA9EAZueYt3TAAA/vnAJVXGrR71Egu4cStCC1+wuz/PMg8VRvEoti7OzdPLdjGycP8e9AAA"
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "opener-compare-portrait-480.webp",
+      "w": 480,
+      "h": 480,
+      "bytes": 13996
+     },
+     {
+      "file": "opener-compare-portrait-720.webp",
+      "w": 720,
+      "h": 720,
+      "bytes": 22910
+     },
+     {
+      "file": "opener-compare-portrait-960.webp",
+      "w": 960,
+      "h": 960,
+      "bytes": 31736
+     }
+    ],
+    "ratio": 1.0,
+    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBACdASoYABgAPuVipk2pJaOiMAwBIByJQBifCYlfNP9TOJZxyvN0fyLBfwTAAAD+/od/0+eALGtH7wAomp5hpjfaKEQIXbnfYVAuYJKcJ82mBKayUfvJ7awOGh8VRguS+zIW8iIiTUQ3G1hs6tZlmH84FFvOIDgGyX/OMpuyMjV3IyivFNtmWp4a2xHWXQaU2yAA"
+   }
+  }
+ },
+ "opener-fit": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmgYodDI, exported from design DAHdmuwm474, 2720x1360",
+  "crops": {
+   "wide": {
+    "files": [
+     {
+      "file": "opener-fit-wide-960.webp",
+      "w": 960,
+      "h": 480,
+      "bytes": 22296
+     },
+     {
+      "file": "opener-fit-wide-1440.webp",
+      "w": 1440,
+      "h": 720,
+      "bytes": 38442
+     },
+     {
+      "file": "opener-fit-wide-1920.webp",
+      "w": 1920,
+      "h": 960,
+      "bytes": 54442
+     },
+     {
+      "file": "opener-fit-wide-2720.webp",
+      "w": 2720,
+      "h": 1360,
+      "bytes": 84548
+     }
+    ],
+    "ratio": 0.5,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAAwAPu1kqk4ppaQiMAgBMB2JZQC7MoAKRqvBRlZQ5heAAP7+bhRwwI9bJom8VNukLtYQ2PjQvCoMIZAIX8SzqrLytyskOc3yp35IAAA="
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "opener-fit-portrait-480.webp",
+      "w": 480,
+      "h": 480,
+      "bytes": 16398
+     },
+     {
+      "file": "opener-fit-portrait-720.webp",
+      "w": 720,
+      "h": 720,
+      "bytes": 27988
+     },
+     {
+      "file": "opener-fit-portrait-960.webp",
+      "w": 960,
+      "h": 960,
+      "bytes": 39052
+     }
+    ],
+    "ratio": 1.0,
+    "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBQCdASoYABgAPu1qsFAppiUiqAqpMB2JZQCBugRoenpsV24u27ZijbLyxnVUjDxx/kAA/vKqOygLDDx+Rq9c0F4NclTunerDJn8aKzynvJ7P432/WMecEvbBl+C027Tpka4FQ9fwKM33BAMywcy4LVfADTII5RXK6yNBnmCJP5bAKhoAAA=="
+   }
+  }
+ },
+ "opener-endgame": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmptF5MU, exported from design DAHdmnkB9jQ, 2720x1360",
+  "crops": {
+   "wide": {
+    "files": [
+     {
+      "file": "opener-endgame-wide-960.webp",
+      "w": 960,
+      "h": 480,
+      "bytes": 23092
+     },
+     {
+      "file": "opener-endgame-wide-1440.webp",
+      "w": 1440,
+      "h": 720,
+      "bytes": 39056
+     },
+     {
+      "file": "opener-endgame-wide-1920.webp",
+      "w": 1920,
+      "h": 960,
+      "bytes": 53846
+     },
+     {
+      "file": "opener-endgame-wide-2720.webp",
+      "w": 2720,
+      "h": 1360,
+      "bytes": 81560
+     }
+    ],
+    "ratio": 0.5,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAgCdASoYAAwAA4BaJZQC7AEPDMcHpU9u27HsfgAA/vnES85mC6QtnZ2YbgBRn73VhKePJ6nWn8EjAS6H0GQFrlsrgoad/+dQENGQAAA="
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "opener-endgame-portrait-480.webp",
+      "w": 480,
+      "h": 480,
+      "bytes": 16752
+     },
+     {
+      "file": "opener-endgame-portrait-720.webp",
+      "w": 720,
+      "h": 720,
+      "bytes": 27644
+     },
+     {
+      "file": "opener-endgame-portrait-960.webp",
+      "w": 960,
+      "h": 960,
+      "bytes": 37786
+     }
+    ],
+    "ratio": 1.0,
+    "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBQCdASoYABgAPu1crE2ppKSiMBgMATAdiWcAuwAQ7+rPI+kJ6pgut1auhe20q9mSRavAAP7ujqIR1s10aGeUBcAxm3XERpCNi63aVBiZN/Y3pnQuuDdnX/sBudpKnxX3jVby51Y8R26d/VzEHXTr8U+d7gDLqQuTZeYZCRWRx0tsKNYij6HvpIdaU9PfSKp+zfG4EAAAAA=="
+   }
+  }
+ },
+ "closing-hall": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdm-GVxPQ, exported from design DAHdm4R5gJs, 2720x1360",
+  "crops": {
+   "band": {
+    "files": [
+     {
+      "file": "closing-hall-band-960.webp",
+      "w": 960,
+      "h": 400,
+      "bytes": 21742
+     },
+     {
+      "file": "closing-hall-band-1440.webp",
+      "w": 1440,
+      "h": 600,
+      "bytes": 37548
+     },
+     {
+      "file": "closing-hall-band-1920.webp",
+      "w": 1920,
+      "h": 800,
+      "bytes": 53098
+     },
+     {
+      "file": "closing-hall-band-2720.webp",
+      "w": 2720,
+      "h": 1133,
+      "bytes": 82638
+     }
+    ],
+    "ratio": 0.41654411764705884,
+    "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoYAAoAPu1mqk2ppaQiMAgBMB2JZQABFaRkW/C7DKnAAAD+/bo5AiF9Zn4e78oN+jdqgPkydTAhgU2H5MbZNhEMpWY26g0PIee44/ZJV5fXCFjlJSFi6pEPxdwI1UAcAAA="
+   },
+   "portrait": {
+    "files": [
+     {
+      "file": "closing-hall-portrait-480.webp",
+      "w": 480,
+      "h": 600,
+      "bytes": 11302
+     },
+     {
+      "file": "closing-hall-portrait-720.webp",
+      "w": 720,
+      "h": 900,
+      "bytes": 19278
+     },
+     {
+      "file": "closing-hall-portrait-960.webp",
+      "w": 960,
+      "h": 1200,
+      "bytes": 28112
+     }
+    ],
+    "ratio": 1.25,
+    "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoYAB4APuliq02pJaQiMBgMASAdCUAX5w9t/Ai4qUCgMKCXuT+DyTrZf8XRoAD+/oesNkOpiT/W49mnRWcu8bJjzZhO7UV/RkSEgRpIvoJvCyzwxxxEQXQJiA46QBp1hvDdP/TTTiXt8bLtutrZYcQbA4kb0DhK25KgogwawepJA9yoPRhekaI60lYAAA=="
+   }
+  }
+ },
+ "piece-family": {
+  "source": "Canva (company workspace) \u00b7 generated image MAHdmUPMmi4, exported from design DAHdmf_0nUc page 1, 2720x1360",
+  "pieces": {
+   "pawn": {
+    "file": "piece-pawn.webp",
+    "w": 188,
+    "h": 320,
+    "bytes": 12720
+   },
+   "knight": {
+    "file": "piece-knight.webp",
+    "w": 172,
+    "h": 320,
+    "bytes": 18042
+   },
+   "bishop": {
+    "file": "piece-bishop.webp",
+    "w": 142,
+    "h": 320,
+    "bytes": 10948
+   },
+   "rook": {
+    "file": "piece-rook.webp",
+    "w": 178,
+    "h": 320,
+    "bytes": 11510
+   },
+   "queen": {
+    "file": "piece-queen.webp",
+    "w": 143,
+    "h": 320,
+    "bytes": 12870
+   },
+   "king": {
+    "file": "piece-king.webp",
+    "w": 134,
+    "h": 320,
+    "bytes": 11600
+   }
+  }
+ }
+}
