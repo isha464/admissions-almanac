@@ -1249,10 +1249,10 @@ holistic.push({ name: 'ISB', href: '/isb', status: 'PGP YL route', badge: badge(
 }
 if (has(xat)) {
 const male = f.gender === 'male';
-const bm = male ? 96 : 91;
-const hr = male ? (isEng ? 95 : 93) : (isEng ? 90 : 87);
+const bm = male ? 94 : 88;
+const hr = male ? (isEng ? 92 : 90) : (isEng ? 87 : 84);
 const okb = xat >= bm, okh = xat >= hr;
-holistic.push({ name: 'XLRI', href: '/xlri', status: okb ? 'Above the BM call cutoff' : okh ? 'Above the HRM call cutoff' : 'Below 2025 call cutoffs', badge: badge(okb || okh ? 'ok' : 'bad'), text: 'XAT 2025 cutoffs for your group: BM ' + bm + ', HRM ' + hr + ' (General). Section cutoffs also apply; then GD/PI and profile decide.' });
+holistic.push({ name: 'XLRI', href: '/xlri', status: okb ? 'Above the BM call cutoff' : okh ? 'Above the HRM call cutoff' : 'Below 2026 call cutoffs', badge: badge(okb || okh ? 'ok' : 'bad'), text: 'XAT 2026 cutoffs for your group: BM ' + bm + ', HRM ' + hr + ' (General). Section cutoffs also apply; then GD/PI and profile decide.' });
 } else {
 holistic.push({ name: 'XLRI', href: '/xlri', status: 'Add your XAT score', badge: badge('warn'), text: 'XLRI calls candidates on XAT alone, then weighs academics, work, GD/PI and extracurriculars.' });
 }
