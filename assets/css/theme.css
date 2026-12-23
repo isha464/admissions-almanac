@@ -279,7 +279,7 @@ body .hero-g.glass,body .glass.hero-g{background:none!important;border:0!importa
   .aa-b3-ui [data-b3="reset"] span{font-size:0}
   .aa-b3-ui [data-b3="reset"]::before{content:"Reset";font-size:12px}
   .aa-b3-panel{order:3}
-  .aa-b3-panel{position:relative;right:auto;bottom:auto;width:100%;border-left:0;border-top:2px solid var(--champagne);background:var(--graphite)}
+  .aa-b3-panel{position:relative;top:auto;right:auto;bottom:auto;width:100%;border-left:0;border-top:2px solid var(--champagne);background:var(--graphite)}
   .aa-b3-list button{flex:1 1 46%}
 }
 .aa-b3.is-fallback .aa-b3-ui [data-b3="in"],.aa-b3.is-fallback .aa-b3-ui [data-b3="out"],.aa-b3.is-fallback .aa-b3-engage{display:none!important}
