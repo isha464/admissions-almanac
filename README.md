@@ -15,7 +15,7 @@ An independent, research-led guide to admissions at twelve leading Indian MBA in
 | Head to head | Two colleges compared on fees, placements and rankings |
 | Find your fit | Checks a profile against each college's published rules |
 | Who got in | Batch profiles, reported cut-offs, and who each formula favours |
-| Reviews | Student reviews, switched off in this release (see below) |
+| Reviews | Student reviews, hidden in this release (see below) |
 
 ## How the data works
 
@@ -45,18 +45,18 @@ npx serve .
 
 Pages also open at `/<page>.html`. The `/api` functions need Vercel or a compatible runtime.
 
-## Student reviews: switched off
+## Student reviews: hidden for now
 
 The review service is built but not connected to a database in this release. Without one:
 
 - the API reports that reviews are not configured
 - submitting or reporting a review is refused
 - the moderation endpoint is locked
-- every page says plainly that reviews are not switched on yet
+- no page links to reviews, and `/reviews` redirects to the home page
 
 The site never shows sample or placeholder reviews.
 
-Turning reviews on requires an Upstash Redis database and the secret settings `ADMIN_TOKEN` and `REVIEW_SALT`. These are set in the hosting dashboard only and never committed to this repository.
+Turning reviews on requires an Upstash Redis database and the secret settings `ADMIN_TOKEN` and `REVIEW_SALT`. These are set in the hosting dashboard only and never committed to this repository. The page itself is still here as `reviews.html`: to bring it back, remove the `/reviews` redirect from `vercel.json` and restore the menu links.
 
 ## Imagery
 
